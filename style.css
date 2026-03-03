@@ -1,15 +1,20 @@
+
+
 * {
     margin: 0px;
     padding: 0px;
 }
 
 body {
+     overflow-x: hidden;
     background-color: rgba(205, 206, 163, 0.651);
 }
 
 header {
     background-color: bisque;
+    width: 100%;
     text-align: center;
+    
 
     border-radius: 0px 0px 10px 10px;
 }
@@ -23,6 +28,7 @@ header > h1 {
 }
 
 header > img {
+    max-width: 100%;
     width: 580px;
     height: 250px;
     padding-bottom: 0px;
@@ -31,11 +37,13 @@ header > img {
 
 #navegacao {
     text-align: justify;
+    
     margin-top: 15px;
     padding: 0px 0px 10px 5px;
 }
 
 #navegacao > a {
+    
     margin-left: 20px;
     text-decoration: none;
     font-weight: normal;
@@ -85,6 +93,7 @@ main > img {
 }
 
 .ingredientes {
+
     margin-bottom: 35px;
     font-family: sans-serif;
     font-weight: normal;
@@ -99,6 +108,12 @@ main > img {
 }
 
 main > ul {
+    display: inline-flex;
+    max-width: 600px;
+    gap: 40px;
+    flex-direction: column; /* Lista vertical em telas pequenas */
+   
+
     font-size: 1.2em;
     font-family: 'Courier New';
     font-weight: bold;
@@ -112,7 +127,15 @@ ul > li {
 }
 
 main > ol {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os itens quebrem linha */
+    gap: 10px; /* Espaçamento entre itens */
+
     font-size: 1.3em;
+    margin: auto;
+    margin: 5%;
+    
+    line-height: clamp(1.3em, 3vw, 1.8em);
     font-family: Arial, Helvetica, sans-serif;
     color: rgb(78, 78, 49);
 }
@@ -122,6 +145,7 @@ ol > li {
 }
 
 img {
+    min-width: 100px;
     width: 30%;
     margin: 20px 0px ;
 }
